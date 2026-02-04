@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>THE LIFTER | Underground Artists</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#0b0b0b;
+  color:#fff;
+}
+header{
+  text-align:center;
+  padding:30px 15px;
+  background:#111;
+}
+header img{
+  width:120px;
+  border-radius:50%;
+}
+header h1{
+  margin:15px 0 5px;
+  font-size:34px;
+  letter-spacing:3px;
+}
+header p{
+  max-width:720px;
+  margin:auto;
+  color:#ccc;
+  font-size:15px;
+  line-height:1.6;
+}
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+}
+.artist{
+  background:#151515;
+  border-radius:15px;
+  padding:20px;
+  margin-bottom:40px;
+}
+.artist-head{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+.artist-head img{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+}
+.artist-head h2{
+  margin:0;
+  font-size:26px;
+}
+.artist-head span{
+  font-size:14px;
+  color:#aaa;
+}
+.links{
+  margin-top:8px;
+}
+.links a{
+  display:inline-block;
+  margin:5px 6px 0 0;
+  padding:6px 12px;
+  background:#222;
+  color:#fff;
+  text-decoration:none;
+  border-radius:6px;
+  font-size:13px;
+  border:1px solid #333;
+}
+.links a:hover{
+  background:#ff9800;
+  color:#000;
+}
+h3{
+  margin-top:25px;
+  border-bottom:1px solid #333;
+  padding-bottom:5px;
+}
+.track{
+  margin:16px 0;
+}
+.track-name{
+  font-weight:bold;
+  margin-bottom:6px;
+}
+audio{
+  width:100%;
+}
+.controls{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:6px;
+}
+.controls a{
+  background:#ff9800;
+  color:#000;
+  padding:6px 12px;
+  border-radius:6px;
+  font-size:14px;
+  font-weight:bold;
+  text-decoration:none;
+}
+.controls select{
+  background:#222;
+  color:#fff;
+  border:1px solid #444;
+  padding:4px;
+  border-radius:5px;
+}
+iframe{
+  width:100%;
+  height:220px;
+  border-radius:12px;
+  margin-top:12px;
+}
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+  color:#777;
+  border-top:1px solid #222;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="images/TheLifterLogo.png" alt="THE LIFTER Logo">
+  <h1>THE LIFTER</h1>
+  <p>
+    THE LIFTER is an underground artist platform promoting real voices,
+    real music, and real creativity. Discover and connect with rising talent.
+  </p>
+</header>
+
+<div class="container">
+
+<!-- ================= FAKE SMILE TZ ================= -->
+<div class="artist">
+  <div class="artist-head">
+    <img src="images/FakeSmileLogo.png" alt="Fake Smile Tz">
+    <div>
+      <h2>Fake Smile Tz</h2>
+      <span>Underground Hip Hop Artist</span>
+      <div class="links">
+        <a href="https://www.tiktok.com/@fake_smiletz?_r=1&_t=ZS-93cUmJG3c3x" target="_blank">TikTok</a>
+        <a href="https://audiomack.com/fake-smile-tz-" target="_blank">Audiomack</a>
+        <a href="https://youtube.com/@fakesmile-wh5tg?si=lP5L8wEWWh87E8Sw" target="_blank">YouTube</a>
+        <a href="https://www.instagram.com/_fake_smile_tz_?igsh=MjZhY3RpYXRkdXdr" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <h3>🎵 Songs</h3>
+
+  <div class="track">
+    <div class="track-name">Fake Smile Tz – Password</div>
+    <audio id="fs1" controls src="music/Fake_Smile_tz_Password.mp3"></audio>
+    <div class="controls">
+      <a href="music/Fake_Smile_tz_Password.mp3" download>⬇ Download</a>
+      <select onchange="fs1.playbackRate=this.value"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+    </div>
+  </div>
+
+  <div class="track">
+    <div class="track-name">Fake Smile Tz – Stuka</div>
+    <audio id="fs2" controls src="music/Fake_Smile__tz_Stuka.mp3"></audio>
+    <div class="controls">
+      <a href="music/Fake_Smile__tz_Stuka.mp3" download>⬇ Download</a>
+      <select onchange="fs2.playbackRate=this.value"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+    </div>
+  </div>
+
+  <div class="track">
+    <div class="track-name">Fake Smile Tz × Canivaah – Mtoto wa Kishua</div>
+    <audio id="fs3" controls src="music/Fake_smile_Tz_×_Canivaah_-_Mtoto_wa_kishua.mp3"></audio>
+    <div class="controls">
+      <a href="music/Fake_smile_Tz_×_Canivaah_-_Mtoto_wa_kishua.mp3" download>⬇ Download</a>
+      <select onchange="fs3.playbackRate=this.value"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+    </div>
+  </div>
+
+  <h3>🎬 Videos</h3>
+  <iframe src="https://www.youtube.com/embed/2akeigrTit8" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/86QYPh8-HkI" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/Fry0Azi5ja4" allowfullscreen></iframe>
+</div>
+
+<!-- ================= CANIVAAH ================= -->
+<div class="artist">
+  <div class="artist-head">
+    <img src="images/CanivaahLogo.png" alt="Canivaah">
+    <div>
+      <h2>Canivaah</h2>
+      <span>Melodic Underground Artist</span>
+      <div class="links">
+        <a href="https://youtube.com/@canivaah?si=oh1wFtSZ_G-EoAes" target="_blank">YouTube</a>
+        <a href="https://www.tiktok.com/@canivaahtz?_r=1&_t=ZS-93c4lPVGZhF" target="_blank">TikTok</a>
+        <a href="https://www.instagram.com/canivaah?igsh=NzBxODhweXdjNXJy" target="_blank">Instagram</a>
+        <a href="https://audiomack.com/canivaahtz" target="_blank">Audiomack</a>
+      </div>
+    </div>
+  </div>
+
+  <h3>🎵 Songs</h3>
+
+  <div class="track">
+    <div class="track-name">Canivaah – Tunafanana</div>
+    <audio id="cv1" controls src="music/Canivaah_-_Tunafanana.mp3"></audio>
+    <div class="controls">
+      <a href="music/Canivaah_-_Tunafanana.mp3" download>⬇ Download</a>
+      <select onchange="cv1.playbackRate=this.value"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+    </div>
+  </div>
+
+  <div class="track">
+    <div class="track-name">Canivaah – Napendwa</div>
+    <audio id="cv2" controls src="music/Canivaah_-_Napendwa.mp3"></audio>
+    <div class="controls">
+      <a href="music/Canivaah_-_Napendwa.mp3" download>⬇ Download</a>
+      <select onchange="cv2.playbackRate=this.value"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+    </div>
+  </div>
+
+  <div class="track">
+    <div class="track-name">Canivaah × Fake Smile Tz – Mtoto wa Kishua</div>
+    <audio id="cv3" controls src="music/Canivaah x Fake_smile_Tz_Mtoto_wa_kishua.mp3"></audio>
+    <div class="controls">
+      <a href="music/Canivaah x Fake_smile_Tz_Mtoto_wa_kishua.mp3" download>⬇ Download</a>
+      <select onchange="cv3.playbackRate=this.value"><option value="1">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+    </div>
+  </div>
+
+  <h3>🎬 Videos</h3>
+  <iframe src="https://www.youtube.com/embed/wA_yXw6H10I" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/IsdZGuL_fe8" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/C2XaI2S5Mmw" allowfullscreen></iframe>
+</div>
+
+</div>
+
+<footer>
+© 2026 THE LIFTER | Underground Artists Platform
+</footer>
+
+</body>
+</html>
